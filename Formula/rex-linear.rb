@@ -1,8 +1,8 @@
 class RexLinear < Formula
   desc "Your Linear tickets in a Rex terminal view, with linked PRs and comments"
   homepage "https://github.com/Kaboomtastic/rex-linear"
-  url "https://github.com/Kaboomtastic/rex-linear/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "4613479e330382bfe87b06306732ed0e9c1544f9bf959525e36889d344427d7c"
+  url "https://github.com/Kaboomtastic/rex-linear/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "0898ebeff67d82ccfaf7bf5b432015ba9c722d2c4b96c04137e82531b77c22ed"
   license "MIT"
 
   depends_on :macos
